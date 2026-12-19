@@ -1,6 +1,6 @@
  Student Management System
 
-A full-stack **Student Management System** built with **Node.js**, **Express.js**, **PostgreSQL** (via PgAdmin), and **TypeScript**, featuring secure user authentication, dynamic student management, attendance tracking, and marksheet generation.
+A full-stack **Student Management System** built with **Node.js**, **Express.js**, **PostgreSQL** (via PgAdmin), and **TypeScript**, featuring secure user authentication, dynamic student management, attendance tracking, and marksheet generation and this is updated.
 
 ---
 
