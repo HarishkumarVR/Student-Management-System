@@ -13,7 +13,7 @@ export const pool = new Pool(
         port: parseInt(process.env.PGPORT || '5432', 10),
         user: process.env.PGUSER || 'postgres',
         password: process.env.PGPASSWORD || 'postgres',
-        database: process.env.PGDATABASE || 'Anjaan',
+        database: process.env.PGDATABASE || 'Anjaan ',
       }
 );
 //we think is updated.
