@@ -38,6 +38,10 @@ function requireAuth(req: express.Request, res: express.Response, next: express.
   next();
 }
 
+function checkbranch(){
+  break;
+}
+
 app.get('/', (req, res) => res.redirect('/signin'));
 
 // Signup
