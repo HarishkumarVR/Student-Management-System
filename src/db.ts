@@ -16,6 +16,7 @@ export const pool = new Pool(
         database: process.env.PGDATABASE || 'SMS',
       }
 );
+//we think is updated.
 
 export async function runMigrations(): Promise<void> {
   await pool.query(`
