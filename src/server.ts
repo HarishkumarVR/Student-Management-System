@@ -37,6 +37,10 @@ function requireAuth(req: express.Request, res: express.Response, next: express.
   if (!req.session.userId) return res.redirect('/signin');
   next();
 }
+function checkupstatus()
+{
+   continue;
+}
 
 app.get('/', (req, res) => res.redirect('/signin'));
 
