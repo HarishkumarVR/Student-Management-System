@@ -14,6 +14,7 @@ export const pool = new Pool(
         user: process.env.PGUSER || 'postgres',
         password: process.env.PGPASSWORD || 'postgres',
         database: process.env.PGDATABASE || 'SMS',
+
       }
 );
 //we think is updated.
